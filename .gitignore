@@ -1,0 +1,38 @@
+# Compiled binaries
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+*.so
+*.dll
+
+# Debug / build folders
+/build/
+/bin/
+/Debug/
+/Release/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# VS Code
+.vscode/
+
+# Visual Studio
+*.vcxproj*
+*.sln
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# OneDrive (optional but useful in your case)
+*.lnk
