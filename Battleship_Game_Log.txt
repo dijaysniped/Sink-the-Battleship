@@ -1,14 +1,2 @@
 ======= GAME STATS =======
 ==========================
-==== WINNER: PLAYER 2 ====
-==========================
-Player 1
-Total moves: 14
-Total hits: 6
-Total misses: 8
-
-Player 2 
-Total moves: 14
-Total hits: 9
-Total misses: 5
-==========================
